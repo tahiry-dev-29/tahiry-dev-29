@@ -26,7 +26,7 @@ A secure authentication microservice for identity and access management, with to
 
 **NX . NestJS · TypeScript**
 
-### [BOUTIQUE DIARY](https://boutique-d.vercel.app/)
+### [BOUTIQUE](https://boutique-d.vercel.app/)
 
 A modern e-commerce platform focused on product discovery, storytelling and secure, efficient shopping workflows.
 
